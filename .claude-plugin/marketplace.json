@@ -1,0 +1,17 @@
+{
+  "name": "traceeai",
+  "owner": {
+    "name": "Tracee",
+    "email": "support@traceeai.com"
+  },
+  "plugins": [
+    {
+      "name": "traceeai",
+      "source": "./",
+      "description": "Plan, draft, schedule and publish social posts on 50+ networks with Tracee, answer comments and DMs, and see which posts bring leads into your CRM."
+    }
+  ],
+  "metadata": {
+    "description": "Tracee for Claude: social media planning, publishing, inbox and lead attribution."
+  }
+}

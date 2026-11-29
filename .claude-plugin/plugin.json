@@ -1,0 +1,24 @@
+{
+  "name": "traceeai",
+  "displayName": "Tracee",
+  "description": "Plan, draft, schedule and publish social posts on 50+ networks with Tracee, answer comments and DMs, and see which posts bring leads into your CRM.",
+  "version": "1.0.0",
+  "author": {
+    "name": "Tracee",
+    "email": "support@traceeai.com",
+    "url": "https://traceeai.com"
+  },
+  "homepage": "https://traceeai.com/developers/mcp",
+  "repository": "https://github.com/adiel-hub/tracee-claude-plugin",
+  "license": "MIT",
+  "keywords": [
+    "social media",
+    "scheduling",
+    "linkedin",
+    "instagram",
+    "marketing",
+    "crm",
+    "analytics"
+  ],
+  "privacyPolicyUrl": "https://traceeai.com/privacy"
+}

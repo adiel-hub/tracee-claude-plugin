@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "tracee": {
+      "type": "http",
+      "url": "https://traceeai.com/mcp/claude"
+    }
+  }
+}
