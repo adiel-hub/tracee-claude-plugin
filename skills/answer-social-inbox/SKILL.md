@@ -17,7 +17,7 @@ Works through the conversations that wait on the team, one batch at a time, with
 For each conversation the person wants to answer:
 
 1. `inbox action=get thread_id` for the full conversation and the post it's on.
-2. `inbox action=draft thread_id` for three replies in the brand's voice; pass `instruction` when the person said how to answer.
+2. `inbox action=draft thread_id` for three replies in the brand's voice. When the person said how to answer, add it as `instruction`.
 3. Show the person the message and the suggested reply.
 
 ## 3. Send what the person approves
