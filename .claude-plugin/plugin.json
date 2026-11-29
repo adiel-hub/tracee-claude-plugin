@@ -1,10 +1,10 @@
 {
-  "name": "traceeai",
+  "name": "tracee-social",
   "displayName": "Tracee",
   "description": "Plan, draft, schedule and publish social posts on 50+ networks with Tracee, answer comments and DMs, and see which posts bring leads into your CRM.",
   "version": "1.0.0",
   "author": {
-    "name": "Tracee",
+    "name": "Tracee AI",
     "email": "support@traceeai.com",
     "url": "https://traceeai.com"
   },

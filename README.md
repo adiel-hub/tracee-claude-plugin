@@ -18,7 +18,7 @@ Tracee is a social media and go-to-market workspace. This plugin connects Claude
 ## Getting started
 
 1. Create a Tracee account at [traceeai.com](https://traceeai.com) and connect at least one social account.
-2. Install this plugin from Claude's plugin directory, or in Claude Code run `/plugin install traceeai --marketplace adiel-hub/tracee-claude-plugin`. Then ask Claude something like "plan next week's LinkedIn and X posts" or "what did our posts bring in last month?".
+2. Install this plugin from Claude's plugin directory, or in Claude Code run `/plugin install tracee-social --marketplace adiel-hub/tracee-claude-plugin`. Then ask Claude something like "plan next week's LinkedIn and X posts" or "what did our posts bring in last month?".
 3. Sign in to Tracee when Claude asks.
 
 ## Safety and approvals
